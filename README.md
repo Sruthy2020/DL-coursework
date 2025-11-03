@@ -3,8 +3,8 @@
 **Author:** Sruthy Ramesh
 
 This repository contains my research reports and/or notebooks submitted for:
-- Assignment 1 (White Blood Cell Multi-Task Classification)
-- Assignment 2 (Visual Entailment)
+- (White Blood Cell Multi-Task Classification)
+- (Visual Entailment)
 
 Datasets are **not** included due to distribution restrictions.
 
@@ -19,7 +19,7 @@ Datasets are **not** included due to distribution restrictions.
   *Report for the Visual Entailment task.*
 ---
 
-## Assignment 1 White Blood Cell Classification
+## White Blood Cell Classification
 
 **Task Summary**
 - Predict **four** outputs from a single microscopic cell image:
@@ -47,7 +47,7 @@ Datasets are **not** included due to distribution restrictions.
 
 ---
 
-## Assignment 2  Visual Entailment
+## Visual Entailment
 
 **Goal**
 - Predict whether an image *entails* or *contradicts* a short hypothesis sentence.
@@ -155,5 +155,5 @@ It must **not** be reused by other students.
 
 ## Author
 
-**Sruthy R (s3988110)**  
+**Sruthy Ramesh**  
 
